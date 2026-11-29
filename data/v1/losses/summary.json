@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "dataset": "losses_summary",
-  "generated_at": "2026-11-27T15:13:47.478Z",
+  "generated_at": "2026-11-28T14:19:34.348Z",
   "coverage_start": "2022-02-24",
-  "coverage_end": "2026-11-26",
+  "coverage_end": "2026-11-27",
   "record_count": 15,
   "units": {
     "latest_daily": "reported_count",
@@ -55,14 +55,14 @@
       "role": "Recent reports checked against the historical API series; only new daily increments are appended",
       "refresh_status": "secondary_upstream",
       "primary_failure": "HTTP 403",
-      "retrieved_at": "2026-11-27T15:13:47.478Z",
+      "retrieved_at": "2026-11-28T14:19:34.348Z",
       "fetched_urls": [
         "https://index.minfin.com.ua/en/russian-invading/casualties/"
       ],
       "coverage_start": "2026-11-22",
-      "coverage_end": "2026-11-26",
-      "verified_through": "2026-11-26",
-      "report_coverage_end": "2026-11-27",
+      "coverage_end": "2026-11-27",
+      "verified_through": "2026-11-27",
+      "report_coverage_end": "2026-11-28",
       "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
     }
   ],
@@ -70,18 +70,18 @@
   "license_notice": "No blanket license is granted for this collection. Each upstream source retains its own rights and terms. Review the source-specific terms and preserve attribution before reuse.",
   "data": [
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "personnel",
-      "latest_daily": 2262,
-      "last_7_days": 15031,
-      "last_30_days": 64811,
-      "cumulative": 1648161,
-      "daily_average": 948.85,
+      "latest_daily": 2825,
+      "last_7_days": 16126,
+      "last_30_days": 66076,
+      "cumulative": 1650986,
+      "daily_average": 949.93,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "boats",
       "latest_daily": 0,
       "last_7_days": 1,
@@ -89,10 +89,10 @@
       "cumulative": 36,
       "daily_average": 0.02,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "submarines",
       "latest_daily": 0,
       "last_7_days": 0,
@@ -100,98 +100,98 @@
       "cumulative": 2,
       "daily_average": 0,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "tanks",
-      "latest_daily": 2,
-      "last_7_days": 29,
-      "last_30_days": 66,
-      "cumulative": 12514,
+      "latest_daily": 3,
+      "last_7_days": 32,
+      "last_30_days": 68,
+      "cumulative": 12517,
       "daily_average": 7.2,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "armoured_personnel_vehicles",
-      "latest_daily": 11,
-      "last_7_days": 143,
-      "last_30_days": 394,
-      "cumulative": 26003,
-      "daily_average": 14.97,
+      "latest_daily": 35,
+      "last_7_days": 154,
+      "last_30_days": 424,
+      "cumulative": 26038,
+      "daily_average": 14.98,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "artillery_systems",
-      "latest_daily": 33,
-      "last_7_days": 284,
-      "last_30_days": 1184,
-      "cumulative": 52858,
-      "daily_average": 30.43,
+      "latest_daily": 42,
+      "last_7_days": 305,
+      "last_30_days": 1201,
+      "cumulative": 52900,
+      "daily_average": 30.44,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "mlrs",
-      "latest_daily": 2,
-      "last_7_days": 18,
-      "last_30_days": 65,
-      "cumulative": 2306,
+      "latest_daily": 6,
+      "last_7_days": 23,
+      "last_30_days": 67,
+      "cumulative": 2312,
       "daily_average": 1.33,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "vehicles",
-      "latest_daily": 658,
-      "last_7_days": 3216,
-      "last_30_days": 13014,
-      "cumulative": 180752,
-      "daily_average": 104.06,
+      "latest_daily": 575,
+      "last_7_days": 3508,
+      "last_30_days": 13317,
+      "cumulative": 181327,
+      "daily_average": 104.33,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "special_equipment",
-      "latest_daily": 8,
-      "last_7_days": 32,
-      "last_30_days": 92,
-      "cumulative": 4951,
+      "latest_daily": 7,
+      "last_7_days": 37,
+      "last_30_days": 98,
+      "cumulative": 4958,
       "daily_average": 2.85,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "air_defence_systems",
-      "latest_daily": 1,
-      "last_7_days": 7,
-      "last_30_days": 45,
-      "cumulative": 1772,
-      "daily_average": 1.02,
+      "latest_daily": 10,
+      "last_7_days": 15,
+      "last_30_days": 55,
+      "cumulative": 1782,
+      "daily_average": 1.03,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "aircraft",
       "latest_daily": 0,
       "last_7_days": 4,
-      "last_30_days": 7,
+      "last_30_days": 6,
       "cumulative": 456,
       "daily_average": 0.26,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "helicopters",
       "latest_daily": 0,
       "last_7_days": 0,
@@ -199,40 +199,40 @@
       "cumulative": 356,
       "daily_average": 0.2,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "uav",
-      "latest_daily": 1315,
-      "last_7_days": 7971,
-      "last_30_days": 36522,
-      "cumulative": 622317,
-      "daily_average": 358.27,
+      "latest_daily": 1359,
+      "last_7_days": 8265,
+      "last_30_days": 36267,
+      "cumulative": 623676,
+      "daily_average": 358.85,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "unmanned_ground_vehicles",
-      "latest_daily": 14,
-      "last_7_days": 47,
-      "last_30_days": 217,
-      "cumulative": 1955,
+      "latest_daily": 10,
+      "last_7_days": 50,
+      "last_30_days": 223,
+      "cumulative": 1965,
       "daily_average": 1.13,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "metric": "cruise_missiles",
       "latest_daily": 0,
-      "last_7_days": 82,
+      "last_7_days": 0,
       "last_30_days": 138,
       "cumulative": 5278,
       "daily_average": 3.04,
       "first_date": "2022-02-24",
-      "observation_days": 1737
+      "observation_days": 1738
     }
   ]
 }
