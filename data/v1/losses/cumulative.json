@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "dataset": "losses_cumulative",
-  "generated_at": "2026-11-29T14:23:04.326Z",
+  "generated_at": "2026-11-30T17:04:20.446Z",
   "coverage_start": "2022-02-24",
-  "coverage_end": "2026-11-28",
-  "record_count": 1739,
+  "coverage_end": "2026-11-29",
+  "record_count": 1740,
   "units": {
     "personnel": "reported_count_running_total",
     "boats": "reported_count_running_total",
@@ -65,14 +65,14 @@
       "role": "Recent reports checked against the historical API series; only new daily increments are appended",
       "refresh_status": "secondary_upstream",
       "primary_failure": "HTTP 403",
-      "retrieved_at": "2026-11-29T14:23:04.326Z",
+      "retrieved_at": "2026-11-30T17:04:20.447Z",
       "fetched_urls": [
         "https://index.minfin.com.ua/en/russian-invading/casualties/"
       ],
       "coverage_start": "2026-11-22",
-      "coverage_end": "2026-11-28",
-      "verified_through": "2026-11-28",
-      "report_coverage_end": "2026-11-29",
+      "coverage_end": "2026-11-29",
+      "verified_through": "2026-11-29",
+      "report_coverage_end": "2026-11-30",
       "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
     }
   ],
@@ -31379,6 +31379,24 @@
       "helicopters": 356,
       "uav": 625223,
       "unmanned_ground_vehicles": 1973,
+      "cruise_missiles": 5278
+    },
+    {
+      "date": "2026-11-29",
+      "personnel": 1656343,
+      "boats": 36,
+      "submarines": 2,
+      "tanks": 12528,
+      "armoured_personnel_vehicles": 26056,
+      "artillery_systems": 52979,
+      "mlrs": 2315,
+      "vehicles": 182488,
+      "special_equipment": 4971,
+      "air_defence_systems": 1786,
+      "aircraft": 456,
+      "helicopters": 356,
+      "uav": 626588,
+      "unmanned_ground_vehicles": 1980,
       "cruise_missiles": 5278
     }
   ]
