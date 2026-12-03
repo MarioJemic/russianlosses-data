@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset": "fire_historical_monthly",
-  "generated_at": "2026-11-30T17:04:20.446Z",
+  "generated_at": "2026-12-02T00:01:21.579Z",
   "coverage_start": "2012-01-31",
   "coverage_end": "2024-12-31",
   "record_count": 312,
