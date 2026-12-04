@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "dataset": "losses_daily",
-  "generated_at": "2026-12-02T00:01:21.579Z",
+  "generated_at": "2026-12-03T05:10:52.725Z",
   "coverage_start": "2022-02-24",
-  "coverage_end": "2026-11-30",
-  "record_count": 1741,
+  "coverage_end": "2026-12-02",
+  "record_count": 1743,
   "units": {
     "personnel": "reported_count_per_day",
     "boats": "reported_count_per_day",
@@ -65,15 +65,15 @@
       "role": "Recent reports checked against the historical API series; only new daily increments are appended",
       "refresh_status": "secondary_upstream",
       "primary_failure": "HTTP 403",
-      "retrieved_at": "2026-12-02T00:01:21.580Z",
+      "retrieved_at": "2026-12-03T05:10:52.725Z",
       "fetched_urls": [
         "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
         "https://index.minfin.com.ua/en/russian-invading/casualties/"
       ],
       "coverage_start": "2026-11-22",
-      "coverage_end": "2026-11-30",
-      "verified_through": "2026-11-30",
-      "report_coverage_end": "2026-12-01",
+      "coverage_end": "2026-12-02",
+      "verified_through": "2026-12-02",
+      "report_coverage_end": "2026-12-03",
       "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
     }
   ],
@@ -31417,6 +31417,42 @@
       "uav": 1563,
       "unmanned_ground_vehicles": 5,
       "cruise_missiles": 0
+    },
+    {
+      "date": "2026-12-01",
+      "personnel": 1965,
+      "boats": 0,
+      "submarines": 0,
+      "tanks": 2,
+      "armoured_personnel_vehicles": 9,
+      "artillery_systems": 71,
+      "mlrs": 2,
+      "vehicles": 706,
+      "special_equipment": 3,
+      "air_defence_systems": 3,
+      "aircraft": 1,
+      "helicopters": 0,
+      "uav": 1807,
+      "unmanned_ground_vehicles": 10,
+      "cruise_missiles": 0
+    },
+    {
+      "date": "2026-12-02",
+      "personnel": 2367,
+      "boats": 0,
+      "submarines": 0,
+      "tanks": 3,
+      "armoured_personnel_vehicles": 8,
+      "artillery_systems": 78,
+      "mlrs": 6,
+      "vehicles": 688,
+      "special_equipment": 3,
+      "air_defence_systems": 3,
+      "aircraft": 0,
+      "helicopters": 0,
+      "uav": 1754,
+      "unmanned_ground_vehicles": 14,
+      "cruise_missiles": 23
     }
   ]
 }
