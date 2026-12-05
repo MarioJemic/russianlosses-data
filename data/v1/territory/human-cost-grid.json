@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "dataset": "territorial_human_cost_grid",
-  "generated_at": "2026-12-03T05:10:52.725Z",
+  "generated_at": "2026-12-05T13:06:50.628Z",
   "coverage_start": "2022-02-23",
-  "coverage_end": "2026-12-01",
+  "coverage_end": "2026-12-04",
   "record_count": 1911,
-  "event_count": 2718,
-  "interpolated_event_count": 1583,
-  "snapshot_count": 324,
+  "event_count": 2719,
+  "interpolated_event_count": 1584,
+  "snapshot_count": 325,
   "grid": {
     "cell_size_km": 10,
     "modeled_cell_area_km2": 100,
@@ -76,24 +76,7 @@
         }
       ],
       "refresh_status": "upstream",
-      "retrieved_at": "2026-11-22T20:06:09.976Z"
-    },
-    {
-      "name": "Minfin reported Russian losses",
-      "url": "https://index.minfin.com.ua/en/russian-invading/casualties/",
-      "role": "Recent reports checked against the historical API series; only new daily increments are appended",
-      "refresh_status": "secondary_upstream",
-      "primary_failure": "HTTP 403",
-      "retrieved_at": "2026-12-03T05:10:52.725Z",
-      "fetched_urls": [
-        "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
-        "https://index.minfin.com.ua/en/russian-invading/casualties/"
-      ],
-      "coverage_start": "2026-11-22",
-      "coverage_end": "2026-12-02",
-      "verified_through": "2026-12-02",
-      "report_coverage_end": "2026-12-03",
-      "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
+      "retrieved_at": "2026-12-05T13:06:50.628Z"
     },
     {
       "name": "Ukraine Common Operational Dataset administrative boundaries",
@@ -1139,23 +1122,23 @@
       "loss_observation_days": 30,
       "reported_personnel_losses": 68104,
       "russian_gained_cells": 1,
-      "ukrainian_liberated_cells": 0,
-      "changed_cell_events": 1,
-      "unique_changed_cells": 1,
+      "ukrainian_liberated_cells": 1,
+      "changed_cell_events": 2,
+      "unique_changed_cells": 2,
       "russian_gained_km2": 100,
-      "ukrainian_liberated_km2": 0,
-      "gross_changed_km2": 100,
-      "reported_personnel_per_changed_km2": 681.04,
-      "reported_personnel_per_100km2": 68104,
+      "ukrainian_liberated_km2": 100,
+      "gross_changed_km2": 200,
+      "reported_personnel_per_changed_km2": 340.52,
+      "reported_personnel_per_100km2": 34052,
       "allocated_reported_personnel": 68104,
-      "interpolated_transition_events": 0
+      "interpolated_transition_events": 1
     },
     {
       "month": "2026-12",
       "period_start": "2026-12-01",
-      "period_end": "2026-12-01",
-      "loss_observation_days": 1,
-      "reported_personnel_losses": 1965,
+      "period_end": "2026-12-04",
+      "loss_observation_days": 4,
+      "reported_personnel_losses": 9450,
       "russian_gained_cells": 0,
       "ukrainian_liberated_cells": 0,
       "changed_cell_events": 0,
@@ -34867,10 +34850,10 @@
       ],
       "modeled_area_km2": 100,
       "baseline_status": "government_controlled",
-      "latest_status": "russian_occupied",
-      "transition_count": 1,
+      "latest_status": "government_controlled",
+      "transition_count": 2,
       "first_change_month": "2025-07",
-      "latest_change_month": "2025-07",
+      "latest_change_month": "2026-11",
       "events": [
         {
           "sequence": 1,
@@ -34888,6 +34871,23 @@
           "reported_personnel_per_changed_km2": 83.05,
           "reported_personnel_per_100km2": 8305,
           "modeled_personnel_allocation": 8305
+        },
+        {
+          "sequence": 2,
+          "direction": "ukrainian_liberation",
+          "from_status": "russian_occupied",
+          "to_status": "government_controlled",
+          "observed_from": "2026-11-29",
+          "observed_to": "2026-12-04",
+          "interval_days": 5,
+          "observed_month": "2026-12",
+          "modeled_month": "2026-11",
+          "confidence": "interpolated_interval",
+          "changed_area_km2": 100,
+          "reported_personnel_losses": 68104,
+          "reported_personnel_per_changed_km2": 340.52,
+          "reported_personnel_per_100km2": 34052,
+          "modeled_personnel_allocation": 34052
         }
       ]
     },
@@ -39430,9 +39430,9 @@
           "confidence": "same_month",
           "changed_area_km2": 100,
           "reported_personnel_losses": 68104,
-          "reported_personnel_per_changed_km2": 681.04,
-          "reported_personnel_per_100km2": 68104,
-          "modeled_personnel_allocation": 68104
+          "reported_personnel_per_changed_km2": 340.52,
+          "reported_personnel_per_100km2": 34052,
+          "modeled_personnel_allocation": 34052
         }
       ]
     },

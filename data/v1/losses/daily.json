@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "dataset": "losses_daily",
-  "generated_at": "2026-12-03T05:10:52.725Z",
+  "generated_at": "2026-12-05T13:06:50.628Z",
   "coverage_start": "2022-02-24",
-  "coverage_end": "2026-12-02",
-  "record_count": 1743,
+  "coverage_end": "2026-12-04",
+  "record_count": 1745,
   "units": {
     "personnel": "reported_count_per_day",
     "boats": "reported_count_per_day",
@@ -57,24 +57,7 @@
         }
       ],
       "refresh_status": "upstream",
-      "retrieved_at": "2026-11-22T20:06:09.976Z"
-    },
-    {
-      "name": "Minfin reported Russian losses",
-      "url": "https://index.minfin.com.ua/en/russian-invading/casualties/",
-      "role": "Recent reports checked against the historical API series; only new daily increments are appended",
-      "refresh_status": "secondary_upstream",
-      "primary_failure": "HTTP 403",
-      "retrieved_at": "2026-12-03T05:10:52.725Z",
-      "fetched_urls": [
-        "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
-        "https://index.minfin.com.ua/en/russian-invading/casualties/"
-      ],
-      "coverage_start": "2026-11-22",
-      "coverage_end": "2026-12-02",
-      "verified_through": "2026-12-02",
-      "report_coverage_end": "2026-12-03",
-      "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
+      "retrieved_at": "2026-12-05T13:06:50.628Z"
     }
   ],
   "methodology": "Normalized from the upstream daily CSV. Values are reported or claimed losses and are not independently verified by this project. Missing dates are not interpolated.",
@@ -31453,6 +31436,42 @@
       "uav": 1754,
       "unmanned_ground_vehicles": 14,
       "cruise_missiles": 23
+    },
+    {
+      "date": "2026-12-03",
+      "personnel": 2451,
+      "boats": 0,
+      "submarines": 0,
+      "tanks": 0,
+      "armoured_personnel_vehicles": 8,
+      "artillery_systems": 67,
+      "mlrs": 2,
+      "vehicles": 453,
+      "special_equipment": 9,
+      "air_defence_systems": 3,
+      "aircraft": 0,
+      "helicopters": 0,
+      "uav": 1293,
+      "unmanned_ground_vehicles": 6,
+      "cruise_missiles": 0
+    },
+    {
+      "date": "2026-12-04",
+      "personnel": 2667,
+      "boats": 0,
+      "submarines": 0,
+      "tanks": 9,
+      "armoured_personnel_vehicles": 25,
+      "artillery_systems": 38,
+      "mlrs": 2,
+      "vehicles": 567,
+      "special_equipment": 1,
+      "air_defence_systems": 1,
+      "aircraft": 0,
+      "helicopters": 0,
+      "uav": 659,
+      "unmanned_ground_vehicles": 3,
+      "cruise_missiles": 0
     }
   ]
 }
