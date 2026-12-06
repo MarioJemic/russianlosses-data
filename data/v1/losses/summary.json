@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset": "losses_summary",
-  "generated_at": "2026-12-05T13:06:50.628Z",
+  "generated_at": "2026-12-05T14:30:14.327Z",
   "coverage_start": "2022-02-24",
   "coverage_end": "2026-12-04",
   "record_count": 15,
@@ -48,6 +48,23 @@
       ],
       "refresh_status": "upstream",
       "retrieved_at": "2026-12-05T13:06:50.628Z"
+    },
+    {
+      "name": "Minfin reported Russian losses",
+      "url": "https://index.minfin.com.ua/en/russian-invading/casualties/",
+      "role": "Recent reports checked against the historical API series; only new daily increments are appended",
+      "refresh_status": "secondary_upstream",
+      "primary_failure": "HTTP 403",
+      "retrieved_at": "2026-12-05T14:30:14.327Z",
+      "fetched_urls": [
+        "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
+        "https://index.minfin.com.ua/en/russian-invading/casualties/"
+      ],
+      "coverage_start": null,
+      "coverage_end": null,
+      "verified_through": "2026-12-04",
+      "report_coverage_end": "2026-12-05",
+      "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
     }
   ],
   "methodology": "Derived from the normalized daily loss dataset. Seven- and thirty-day values sum the latest observation rows; cumulative and daily-average values cover the complete published series.",

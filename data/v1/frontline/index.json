@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset": "frontline_snapshots",
-  "generated_at": "2026-12-05T13:06:50.628Z",
+  "generated_at": "2026-12-05T14:30:14.327Z",
   "coverage_start": "2022-02-23",
   "coverage_end": "2026-12-04",
   "record_count": 325,
