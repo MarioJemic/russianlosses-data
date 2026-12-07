@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "dataset": "replacement_cost_model",
-  "generated_at": "2026-12-05T14:30:14.327Z",
-  "coverage_start": "2026-12-04",
-  "coverage_end": "2026-12-04",
+  "generated_at": "2026-12-06T14:33:20.355Z",
+  "coverage_start": "2026-12-05",
+  "coverage_end": "2026-12-05",
   "record_count": 39,
   "units": {
     "reported_count": "reported_count_running_total",
@@ -53,15 +53,15 @@
       "role": "Recent reports checked against the historical API series; only new daily increments are appended",
       "refresh_status": "secondary_upstream",
       "primary_failure": "HTTP 403",
-      "retrieved_at": "2026-12-05T14:30:14.327Z",
+      "retrieved_at": "2026-12-06T14:33:20.355Z",
       "fetched_urls": [
         "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
         "https://index.minfin.com.ua/en/russian-invading/casualties/"
       ],
-      "coverage_start": null,
-      "coverage_end": null,
-      "verified_through": "2026-12-04",
-      "report_coverage_end": "2026-12-05",
+      "coverage_start": "2026-12-05",
+      "coverage_end": "2026-12-05",
+      "verified_through": "2026-12-05",
+      "report_coverage_end": "2026-12-06",
       "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
     }
   ],
@@ -69,15 +69,15 @@
   "license_notice": "No blanket license is granted for this collection. Each upstream source retains its own rights and terms. Review the source-specific terms and preserve attribution before reuse.",
   "data": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "personnel",
-      "reported_count": 1667824,
+      "reported_count": 1670117,
       "unit_cost_usd": 15000,
-      "modeled_cost_usd": 25017360000
+      "modeled_cost_usd": 25051755000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "boats",
       "reported_count": 36,
@@ -85,7 +85,7 @@
       "modeled_cost_usd": 43200000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "tanks",
       "reported_count": 12543,
@@ -93,47 +93,47 @@
       "modeled_cost_usd": 37629000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "armoured_personnel_vehicles",
-      "reported_count": 26109,
+      "reported_count": 26115,
       "unit_cost_usd": 600000,
-      "modeled_cost_usd": 15665400000
+      "modeled_cost_usd": 15669000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "artillery_systems",
-      "reported_count": 53293,
+      "reported_count": 53327,
       "unit_cost_usd": 1200000,
-      "modeled_cost_usd": 63951600000
+      "modeled_cost_usd": 63992400000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "mlrs",
-      "reported_count": 2330,
+      "reported_count": 2335,
       "unit_cost_usd": 2500000,
-      "modeled_cost_usd": 5825000000
+      "modeled_cost_usd": 5837500000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "vehicles",
-      "reported_count": 185392,
+      "reported_count": 185891,
       "unit_cost_usd": 90000,
-      "modeled_cost_usd": 16685280000
+      "modeled_cost_usd": 16730190000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "special_equipment",
-      "reported_count": 4995,
+      "reported_count": 4997,
       "unit_cost_usd": 250000,
-      "modeled_cost_usd": 1248750000
+      "modeled_cost_usd": 1249250000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "air_defence_systems",
       "reported_count": 1797,
@@ -141,7 +141,7 @@
       "modeled_cost_usd": 21564000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "aircraft",
       "reported_count": 457,
@@ -149,7 +149,7 @@
       "modeled_cost_usd": 8226000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "helicopters",
       "reported_count": 356,
@@ -157,31 +157,31 @@
       "modeled_cost_usd": 4272000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "uav",
-      "reported_count": 633664,
+      "reported_count": 634979,
       "unit_cost_usd": 30000,
-      "modeled_cost_usd": 19009920000
+      "modeled_cost_usd": 19049370000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "conservative",
       "category": "cruise_missiles",
-      "reported_count": 5301,
+      "reported_count": 5326,
       "unit_cost_usd": 750000,
-      "modeled_cost_usd": 3975750000
+      "modeled_cost_usd": 3994500000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "personnel",
-      "reported_count": 1667824,
+      "reported_count": 1670117,
       "unit_cost_usd": 30000,
-      "modeled_cost_usd": 50034720000
+      "modeled_cost_usd": 50103510000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "boats",
       "reported_count": 36,
@@ -189,7 +189,7 @@
       "modeled_cost_usd": 144000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "tanks",
       "reported_count": 12543,
@@ -197,47 +197,47 @@
       "modeled_cost_usd": 75258000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "armoured_personnel_vehicles",
-      "reported_count": 26109,
+      "reported_count": 26115,
       "unit_cost_usd": 1500000,
-      "modeled_cost_usd": 39163500000
+      "modeled_cost_usd": 39172500000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "artillery_systems",
-      "reported_count": 53293,
+      "reported_count": 53327,
       "unit_cost_usd": 3000000,
-      "modeled_cost_usd": 159879000000
+      "modeled_cost_usd": 159981000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "mlrs",
-      "reported_count": 2330,
+      "reported_count": 2335,
       "unit_cost_usd": 5000000,
-      "modeled_cost_usd": 11650000000
+      "modeled_cost_usd": 11675000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "vehicles",
-      "reported_count": 185392,
+      "reported_count": 185891,
       "unit_cost_usd": 150000,
-      "modeled_cost_usd": 27808800000
+      "modeled_cost_usd": 27883650000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "special_equipment",
-      "reported_count": 4995,
+      "reported_count": 4997,
       "unit_cost_usd": 750000,
-      "modeled_cost_usd": 3746250000
+      "modeled_cost_usd": 3747750000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "air_defence_systems",
       "reported_count": 1797,
@@ -245,7 +245,7 @@
       "modeled_cost_usd": 44925000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "aircraft",
       "reported_count": 457,
@@ -253,7 +253,7 @@
       "modeled_cost_usd": 15995000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "helicopters",
       "reported_count": 356,
@@ -261,31 +261,31 @@
       "modeled_cost_usd": 7832000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "uav",
-      "reported_count": 633664,
+      "reported_count": 634979,
       "unit_cost_usd": 100000,
-      "modeled_cost_usd": 63366400000
+      "modeled_cost_usd": 63497900000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "baseline",
       "category": "cruise_missiles",
-      "reported_count": 5301,
+      "reported_count": 5326,
       "unit_cost_usd": 1500000,
-      "modeled_cost_usd": 7951500000
+      "modeled_cost_usd": 7989000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "personnel",
-      "reported_count": 1667824,
+      "reported_count": 1670117,
       "unit_cost_usd": 50000,
-      "modeled_cost_usd": 83391200000
+      "modeled_cost_usd": 83505850000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "boats",
       "reported_count": 36,
@@ -293,7 +293,7 @@
       "modeled_cost_usd": 540000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "tanks",
       "reported_count": 12543,
@@ -301,47 +301,47 @@
       "modeled_cost_usd": 125430000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "armoured_personnel_vehicles",
-      "reported_count": 26109,
+      "reported_count": 26115,
       "unit_cost_usd": 3000000,
-      "modeled_cost_usd": 78327000000
+      "modeled_cost_usd": 78345000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "artillery_systems",
-      "reported_count": 53293,
+      "reported_count": 53327,
       "unit_cost_usd": 7000000,
-      "modeled_cost_usd": 373051000000
+      "modeled_cost_usd": 373289000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "mlrs",
-      "reported_count": 2330,
+      "reported_count": 2335,
       "unit_cost_usd": 12000000,
-      "modeled_cost_usd": 27960000000
+      "modeled_cost_usd": 28020000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "vehicles",
-      "reported_count": 185392,
+      "reported_count": 185891,
       "unit_cost_usd": 350000,
-      "modeled_cost_usd": 64887200000
+      "modeled_cost_usd": 65061850000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "special_equipment",
-      "reported_count": 4995,
+      "reported_count": 4997,
       "unit_cost_usd": 2000000,
-      "modeled_cost_usd": 9990000000
+      "modeled_cost_usd": 9994000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "air_defence_systems",
       "reported_count": 1797,
@@ -349,7 +349,7 @@
       "modeled_cost_usd": 125790000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "aircraft",
       "reported_count": 457,
@@ -357,7 +357,7 @@
       "modeled_cost_usd": 36560000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "helicopters",
       "reported_count": 356,
@@ -365,20 +365,20 @@
       "modeled_cost_usd": 16020000000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "uav",
-      "reported_count": 633664,
+      "reported_count": 634979,
       "unit_cost_usd": 350000,
-      "modeled_cost_usd": 221782400000
+      "modeled_cost_usd": 222242650000
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "scenario": "high",
       "category": "cruise_missiles",
-      "reported_count": 5301,
+      "reported_count": 5326,
       "unit_cost_usd": 3000000,
-      "modeled_cost_usd": 15903000000
+      "modeled_cost_usd": 15978000000
     }
   ]
 }
