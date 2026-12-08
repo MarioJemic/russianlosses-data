@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "dataset": "frontline_snapshots",
-  "generated_at": "2026-12-06T14:33:20.355Z",
+  "generated_at": "2026-12-07T17:08:20.453Z",
   "coverage_start": "2022-02-23",
-  "coverage_end": "2026-12-05",
+  "coverage_end": "2026-12-06",
   "record_count": 326,
   "sources": [
     {
@@ -1642,13 +1642,13 @@
       "url": "/data/v1/frontline/history/deepstatemap_20261204.geojson"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "phase": "full_scale_war",
-      "url": "/data/v1/frontline/history/deepstatemap_20261205.geojson"
+      "url": "/data/v1/frontline/history/deepstatemap_20261206.geojson"
     }
   ],
   "latest": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "url": "/data/v1/frontline/latest.geojson"
   }
 }
