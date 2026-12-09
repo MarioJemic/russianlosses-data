@@ -1,7 +1,7 @@
 {
   "api_version": "v1",
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-07T17:08:20.453Z",
+  "generated_at": "2026-12-08T16:52:32.740Z",
   "publisher": {
     "name": "Russian Losses Dashboard",
     "website": "https://russianlosses.pages.dev/",
@@ -15,8 +15,8 @@
       "title": "Daily reported Russian losses",
       "description": "Daily reported or claimed personnel and equipment loss increments.",
       "coverage_start": "2022-02-24",
-      "coverage_end": "2026-12-06",
-      "record_count": 1747,
+      "coverage_end": "2026-12-07",
+      "record_count": 1748,
       "schema": "/data/v1/schema/losses-record.schema.json",
       "sources": [
         {
@@ -61,15 +61,15 @@
           "role": "Recent reports checked against the historical API series; only new daily increments are appended",
           "refresh_status": "secondary_upstream",
           "primary_failure": "HTTP 403",
-          "retrieved_at": "2026-12-07T17:08:20.454Z",
+          "retrieved_at": "2026-12-08T16:52:32.740Z",
           "fetched_urls": [
             "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
             "https://index.minfin.com.ua/en/russian-invading/casualties/"
           ],
           "coverage_start": "2026-12-05",
-          "coverage_end": "2026-12-06",
-          "verified_through": "2026-12-06",
-          "report_coverage_end": "2026-12-07",
+          "coverage_end": "2026-12-07",
+          "verified_through": "2026-12-07",
+          "report_coverage_end": "2026-12-08",
           "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
         }
       ],
@@ -77,20 +77,20 @@
         {
           "path": "/data/v1/losses/daily.json",
           "media_type": "application/json",
-          "bytes": 743607,
-          "sha256": "6286c962cbe501486e2f67dbbd654b2f9721168ac214d5f281cfa751a73a4e64"
+          "bytes": 744035,
+          "sha256": "76545f06c5902f5ba789d3545497302254cb19bbdd2b7b87cd71e5184d75b923"
         },
         {
           "path": "/data/v1/losses/daily.csv",
           "media_type": "text/csv",
-          "bytes": 83585,
-          "sha256": "287d14068f4edfc7e3ef1d6ac1069e962b55f06e6715d1b7312e387647a2f2d8"
+          "bytes": 83637,
+          "sha256": "df38b7b49fa64ed5811a688a2538e6dfd8e0260adad06939652ed3b8302f3410"
         }
       ],
       "category": "losses",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
-      "last_observation": "2026-12-06",
+      "generated_at": "2026-12-08T16:52:32.740Z",
+      "last_observation": "2026-12-07",
       "temporal_resolution": "date"
     },
     {
@@ -98,8 +98,8 @@
       "title": "Cumulative reported Russian losses",
       "description": "Running totals calculated from every published daily loss field.",
       "coverage_start": "2022-02-24",
-      "coverage_end": "2026-12-06",
-      "record_count": 1747,
+      "coverage_end": "2026-12-07",
+      "record_count": 1748,
       "schema": "/data/v1/schema/losses-record.schema.json",
       "sources": [
         {
@@ -144,15 +144,15 @@
           "role": "Recent reports checked against the historical API series; only new daily increments are appended",
           "refresh_status": "secondary_upstream",
           "primary_failure": "HTTP 403",
-          "retrieved_at": "2026-12-07T17:08:20.454Z",
+          "retrieved_at": "2026-12-08T16:52:32.740Z",
           "fetched_urls": [
             "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
             "https://index.minfin.com.ua/en/russian-invading/casualties/"
           ],
           "coverage_start": "2026-12-05",
-          "coverage_end": "2026-12-06",
-          "verified_through": "2026-12-06",
-          "report_coverage_end": "2026-12-07",
+          "coverage_end": "2026-12-07",
+          "verified_through": "2026-12-07",
+          "report_coverage_end": "2026-12-08",
           "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
         }
       ],
@@ -160,20 +160,20 @@
         {
           "path": "/data/v1/losses/cumulative.json",
           "media_type": "application/json",
-          "bytes": 798806,
-          "sha256": "f7b83a3930570a9a5e864c8a8b4bfbb358a32a51d1b16fc975a9f086e52af7fe"
+          "bytes": 799271,
+          "sha256": "5a8179950d168bad696a5210b2f9745a63901cd061244c6e0309299e0c75017b"
         },
         {
           "path": "/data/v1/losses/cumulative.csv",
           "media_type": "text/csv",
-          "bytes": 138648,
-          "sha256": "1a3ed32af90d1c68b78dc58b16a85b7554043b6da16296eeb3e1b26c76e5f88d"
+          "bytes": 138737,
+          "sha256": "42732f6f91692e889994ba009065bd1fc796558d915caf109d1b87934b52a16a"
         }
       ],
       "category": "losses",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
-      "last_observation": "2026-12-06",
+      "generated_at": "2026-12-08T16:52:32.740Z",
+      "last_observation": "2026-12-07",
       "temporal_resolution": "date"
     },
     {
@@ -181,7 +181,7 @@
       "title": "Latest reported loss summary",
       "description": "Latest daily, 7-day, 30-day, cumulative, and daily-average values for each reported loss metric.",
       "coverage_start": "2022-02-24",
-      "coverage_end": "2026-12-06",
+      "coverage_end": "2026-12-07",
       "record_count": 15,
       "schema": "/data/v1/schema/losses-summary-record.schema.json",
       "sources": [
@@ -227,15 +227,15 @@
           "role": "Recent reports checked against the historical API series; only new daily increments are appended",
           "refresh_status": "secondary_upstream",
           "primary_failure": "HTTP 403",
-          "retrieved_at": "2026-12-07T17:08:20.454Z",
+          "retrieved_at": "2026-12-08T16:52:32.740Z",
           "fetched_urls": [
             "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
             "https://index.minfin.com.ua/en/russian-invading/casualties/"
           ],
           "coverage_start": "2026-12-05",
-          "coverage_end": "2026-12-06",
-          "verified_through": "2026-12-06",
-          "report_coverage_end": "2026-12-07",
+          "coverage_end": "2026-12-07",
+          "verified_through": "2026-12-07",
+          "report_coverage_end": "2026-12-08",
           "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
         }
       ],
@@ -243,28 +243,28 @@
         {
           "path": "/data/v1/losses/summary.json",
           "media_type": "application/json",
-          "bytes": 6954,
-          "sha256": "7b9b463ae5139ae8f51b1bacd76768d9d01361cebf3bd9f8a9441e641d356279"
+          "bytes": 6955,
+          "sha256": "ce352de4894d979a7ae04d20188dd34a35276baf7d09a5e8d3c4a9a51a6c0ca2"
         },
         {
           "path": "/data/v1/losses/summary.csv",
           "media_type": "text/csv",
-          "bytes": 1007,
-          "sha256": "03beac673a47f5ea79bfe4d370a5180a2f79b534547e31f58d03435ffd556095"
+          "bytes": 1008,
+          "sha256": "72b4dc5ddd407cd96f274aa4525954dd7bb175cb01feca67b1f54ee7690477e6"
         }
       ],
       "category": "losses",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
-      "last_observation": "2026-12-06",
+      "generated_at": "2026-12-08T16:52:32.740Z",
+      "last_observation": "2026-12-07",
       "temporal_resolution": "date"
     },
     {
       "id": "replacement_cost_model",
       "title": "Modeled replacement cost",
       "description": "Low, base, and high unit-cost assumptions applied to the latest cumulative reported losses.",
-      "coverage_start": "2026-12-06",
-      "coverage_end": "2026-12-06",
+      "coverage_start": "2026-12-07",
+      "coverage_end": "2026-12-07",
       "record_count": 39,
       "schema": "/data/v1/schema/replacement-cost-record.schema.json",
       "sources": [
@@ -310,15 +310,15 @@
           "role": "Recent reports checked against the historical API series; only new daily increments are appended",
           "refresh_status": "secondary_upstream",
           "primary_failure": "HTTP 403",
-          "retrieved_at": "2026-12-07T17:08:20.454Z",
+          "retrieved_at": "2026-12-08T16:52:32.740Z",
           "fetched_urls": [
             "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
             "https://index.minfin.com.ua/en/russian-invading/casualties/"
           ],
           "coverage_start": "2026-12-05",
-          "coverage_end": "2026-12-06",
-          "verified_through": "2026-12-06",
-          "report_coverage_end": "2026-12-07",
+          "coverage_end": "2026-12-07",
+          "verified_through": "2026-12-07",
+          "report_coverage_end": "2026-12-08",
           "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
         }
       ],
@@ -326,20 +326,20 @@
         {
           "path": "/data/v1/models/replacement-cost.json",
           "media_type": "application/json",
-          "bytes": 10864,
-          "sha256": "1c41b8442265e3197deb3242c4ad488081fb05967d29554465e25e9e17fcff4c"
+          "bytes": 10865,
+          "sha256": "716c483cb592e56f20a3beecbb537de3f641f8d7365ce279bdbe86effeb5508a"
         },
         {
           "path": "/data/v1/models/replacement-cost.csv",
           "media_type": "text/csv",
-          "bytes": 2308,
-          "sha256": "532da18a16b0afc358d3fe662714012a209a46dadf3a160fa4ddea558f3001c6"
+          "bytes": 2309,
+          "sha256": "8c9a31ea8a94c9040fa34fe0a37185343636112f49c589194caa8ff59e09af00"
         }
       ],
       "category": "losses",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
-      "last_observation": "2026-12-06",
+      "generated_at": "2026-12-08T16:52:32.740Z",
+      "last_observation": "2026-12-07",
       "temporal_resolution": "date"
     },
     {
@@ -362,7 +362,7 @@
           "path": "/data/v1/territory/daily.json",
           "media_type": "application/json",
           "bytes": 574747,
-          "sha256": "c9bc6da9e29cfa7beab911d09aa7b7735e9810d8de4d88b35ec2b19ccce0a7ad"
+          "sha256": "5112d8d0658f06dfb82b486892080df785caa95e6b43b63985cee39ba0f8b7f2"
         },
         {
           "path": "/data/v1/territory/daily.csv",
@@ -385,7 +385,7 @@
       ],
       "category": "territory",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-09-02",
       "temporal_resolution": "date"
     },
@@ -409,7 +409,7 @@
           "path": "/data/v1/territory/periodic.json",
           "media_type": "application/json",
           "bytes": 50991,
-          "sha256": "b42afc901109089c48d3e450645d5a7c1b0a1f239f5eb1ed6156c726f1d71d9d"
+          "sha256": "11d1cd6522db9f168b6bfd4e959f6bc7f11771e2b3cd23ad67978b8fb8ae8d05"
         },
         {
           "path": "/data/v1/territory/periodic.csv",
@@ -420,7 +420,7 @@
       ],
       "category": "territory",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-09-02",
       "temporal_resolution": "mixed"
     },
@@ -454,7 +454,7 @@
           "path": "/data/v1/territory/regions.json",
           "media_type": "application/json",
           "bytes": 12809,
-          "sha256": "0064e3ff0a6309542bb1effcb37bdf0cf7b58581391c705f8acbfd5ba851e243"
+          "sha256": "b0436e9416d9e108660003f5f315bcfd11f1dbaeb4244a58b383a06b7b735962"
         },
         {
           "path": "/data/v1/territory/regions.geojson",
@@ -466,12 +466,12 @@
           "path": "/data/v1/territory/regions-history.json",
           "media_type": "application/json",
           "bytes": 3783566,
-          "sha256": "d510720907b1cadfb70014784f26e71b5744842cf1c3fde890f2af4e65fe6b93"
+          "sha256": "f2bbdf096fba0405d693c650afae2dc18bab4582f6e420f2a8c0dc8b399ba2e7"
         }
       ],
       "category": "territory",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-12-06",
       "temporal_resolution": "date"
     },
@@ -531,15 +531,15 @@
           "role": "Recent reports checked against the historical API series; only new daily increments are appended",
           "refresh_status": "secondary_upstream",
           "primary_failure": "HTTP 403",
-          "retrieved_at": "2026-12-07T17:08:20.454Z",
+          "retrieved_at": "2026-12-08T16:52:32.740Z",
           "fetched_urls": [
             "https://index.minfin.com.ua/en/russian-invading/casualties/2026-11/",
             "https://index.minfin.com.ua/en/russian-invading/casualties/"
           ],
           "coverage_start": "2026-12-05",
-          "coverage_end": "2026-12-06",
-          "verified_through": "2026-12-06",
-          "report_coverage_end": "2026-12-07",
+          "coverage_end": "2026-12-07",
+          "verified_through": "2026-12-07",
+          "report_coverage_end": "2026-12-08",
           "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
         },
         {
@@ -553,7 +553,7 @@
           "path": "/data/v1/territory/human-cost-grid.json",
           "media_type": "application/json",
           "bytes": 2763106,
-          "sha256": "ea48a131c97dcb954adb675e2523934e0495542ac32b970ca3857eafc3a642c2"
+          "sha256": "4fc8dd29756cd2b6ac68973d2664fed067940019a75536a125b8b115faada585"
         },
         {
           "path": "/data/v1/territory/human-cost-monthly.csv",
@@ -564,7 +564,7 @@
       ],
       "category": "territory",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-12-06",
       "temporal_resolution": "date"
     },
@@ -588,7 +588,7 @@
           "path": "/data/v1/frontline/index.json",
           "media_type": "application/json",
           "bytes": 48554,
-          "sha256": "6138eccf63ecf74e3258c81868ae114d508fcb5ca09e8bf93108735b18b21391"
+          "sha256": "c29a9f741d53a5e5314acecbb6db660e29d045e35685c0212f96cb79b048f1cf"
         },
         {
           "path": "/data/v1/frontline/latest.geojson",
@@ -2555,7 +2555,7 @@
       ],
       "category": "territory",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-12-06",
       "temporal_resolution": "date"
     },
@@ -2565,7 +2565,7 @@
       "description": "Uses the dashboard Combined algorithm: exact previous calendar month-end opening (23 February for February 2022), latest usable closing from the same source, later coverage preferred, DeepState wins ties. Alternate-source replacement covers the entire interval. No subtraction of DS and NZZ absolute areas, interpolation, or bridging missing months. Partial intervals retain their actual end date; missing data is null, not zero. Mixed-source sums are estimates, not a single-source occupied-area total. Source revisions may affect changes.",
       "category": "territory",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-12-06",
       "temporal_resolution": "month",
       "coverage_start": "2022-02-23",
@@ -2589,13 +2589,13 @@
           "path": "/data/v1/territory/monthly-combined.json",
           "media_type": "application/json",
           "bytes": 35941,
-          "sha256": "ed4311d0aa41743f79a230cbeb1c41b9666683a525ce372ac11c07b2d442b87d"
+          "sha256": "4b3018e289f8f105155818ed5084229eaf676918aa58601e2182a9c7ec36be3a"
         },
         {
           "path": "/data/v1/territory/monthly-combined.csv",
           "media_type": "text/csv",
           "bytes": 13379,
-          "sha256": "21e05d39e9f00d3c27e3a2161c42f2309d44974b14617e862db9471e5a53a2d5"
+          "sha256": "1eb056ba7cae961f6356020d2a2092c953e971f9becd92a287bb0766bf9a2140"
         }
       ]
     },
@@ -2605,7 +2605,7 @@
       "description": "Transparency International Corruption Perceptions Index. Rank position is lower-is-better; CPI score is 0 highly corrupt to 100 very clean. Coverage describes annual reference or edition years, not daily observations. Missing numeric CSV cells represent null, never zero. Unknown source release dates and response hashes remain null.",
       "category": "social",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2025",
       "temporal_resolution": "year",
       "time_basis": "reference_year",
@@ -2625,7 +2625,7 @@
           "path": "/data/v1/social/corruption.json",
           "media_type": "application/json",
           "bytes": 18111,
-          "sha256": "e59959d31a96fc6c847d4599e6b988f4584df69a84f4016f5d3d017a1adc2486"
+          "sha256": "2544e8b1cfc8f11a5bd0473d9dd548a677bd65b7c38971214f6d552fd70ee4a5"
         },
         {
           "path": "/data/v1/social/corruption.csv",
@@ -2641,7 +2641,7 @@
       "description": "World Bank Gini index, 0-100. Lower values indicate a more equal income distribution. Missing observations remain null; national survey years and coverage differ. Coverage describes annual reference or edition years, not daily observations. Missing numeric CSV cells represent null, never zero. Unknown source release dates and response hashes remain null.",
       "category": "social",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2023",
       "temporal_resolution": "year",
       "time_basis": "reference_year",
@@ -2661,7 +2661,7 @@
           "path": "/data/v1/social/gini.json",
           "media_type": "application/json",
           "bytes": 17680,
-          "sha256": "d2327569991c6f0534f6df5cf14c285453b4f4da0e3e2f6cd5a48d9bad9b16bc"
+          "sha256": "be7878d6f32277d659299972a9f1e45c4b6afe3be3ee89e9fea85965592565a5"
         },
         {
           "path": "/data/v1/social/gini.csv",
@@ -2677,7 +2677,7 @@
       "description": "Life expectancy at birth, both sexes. Published WDI estimates from UN population estimates and national statistical sources; not a count of wartime deaths. Source revisions and wartime population coverage affect comparability. Coverage describes annual reference or edition years, not daily observations. Missing numeric CSV cells represent null, never zero. Unknown source release dates and response hashes remain null.",
       "category": "social",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2024",
       "temporal_resolution": "year",
       "time_basis": "reference_year",
@@ -2697,7 +2697,7 @@
           "path": "/data/v1/social/life-expectancy.json",
           "media_type": "application/json",
           "bytes": 40563,
-          "sha256": "cf5e198a58a028fddc597f72a875f9ae408e1223e5451fc93d3aea235e5c4f8f"
+          "sha256": "65d3a10ebe154d5a388d21d6d7076afad10807020a1b8e6ab133b314cffdd81c"
         },
         {
           "path": "/data/v1/social/life-expectancy.csv",
@@ -2713,7 +2713,7 @@
       "description": "Birth rate minus death rate per 1,000 people, matched by country and year. Derived from published WDI demographic estimates; excludes migration and is not total population change. Coverage describes annual reference or edition years, not daily observations. Missing numeric CSV cells represent null, never zero. Unknown source release dates and response hashes remain null.",
       "category": "social",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2024",
       "temporal_resolution": "year",
       "time_basis": "reference_year",
@@ -2738,7 +2738,7 @@
           "path": "/data/v1/social/natural-change.json",
           "media_type": "application/json",
           "bytes": 41741,
-          "sha256": "18f31e70be3058a61f6e64e49e4cc8c1299af2ae68a16917b3dc63a06be30af9"
+          "sha256": "91c50438b0b4d7615b5c6a715508485e9fbbbeee897f5317761fe4fd65af04d1"
         },
         {
           "path": "/data/v1/social/natural-change.csv",
@@ -2754,7 +2754,7 @@
       "description": "RSF World Press Freedom Index, 0-100; higher means greater press freedom. Edition year, generally assessing the preceding calendar year with exceptional updates. Uses only the methodology introduced in 2022; earlier scores are not joined to this series. Coverage describes annual reference or edition years, not daily observations. Missing numeric CSV cells represent null, never zero. Unknown source release dates and response hashes remain null.",
       "category": "social",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026",
       "temporal_resolution": "year",
       "time_basis": "edition_year",
@@ -2794,7 +2794,7 @@
           "path": "/data/v1/social/press-freedom.json",
           "media_type": "application/json",
           "bytes": 11164,
-          "sha256": "9bcbf90805ba311b5f668a5804a7dd23e0c1a298d961c18b83532299e66a0909"
+          "sha256": "391ebef5d0958e31feb0b10e50db3aa3d0bf4d658dcabbf72b7fbf4db4495eeb"
         },
         {
           "path": "/data/v1/social/press-freedom.csv",
@@ -2810,7 +2810,7 @@
       "description": "ILO modeled estimates via World Bank WDI. Share of the labor force aged 15-24 without work, available and seeking employment, not the share of all young people. Lower unemployment alone does not establish greater social stability. Coverage describes annual reference or edition years, not daily observations. Missing numeric CSV cells represent null, never zero. Unknown source release dates and response hashes remain null.",
       "category": "social",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2025",
       "temporal_resolution": "year",
       "time_basis": "reference_year",
@@ -2830,7 +2830,7 @@
           "path": "/data/v1/social/youth-unemployment.json",
           "media_type": "application/json",
           "bytes": 42177,
-          "sha256": "3137bb8e724117b3640209d21f322e9d4771c00d533bd146ef23f95d4f1cdcab"
+          "sha256": "5c044a4fd7d19f3a4821c2187a3bec20098ba0808bf370a65c9906d1ca4d54ee"
         },
         {
           "path": "/data/v1/social/youth-unemployment.csv",
@@ -2846,7 +2846,7 @@
       "description": "World Bank WGI perception-based governance score, 0-100; higher means stronger rule of law. The 2025 revision recalculates the historical series consistently. Shaded bands show the published 90% confidence intervals, not separate observations. Coverage describes annual reference or edition years, not daily observations. Missing numeric CSV cells represent null, never zero. Unknown source release dates and response hashes remain null.",
       "category": "social",
       "catalog_group": "primary",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2025",
       "temporal_resolution": "year",
       "time_basis": "reference_year",
@@ -2866,7 +2866,7 @@
           "path": "/data/v1/social/rule-of-law.json",
           "media_type": "application/json",
           "bytes": 41881,
-          "sha256": "347ba681fb7fc67603916e7158f5a8b1e08507d0b347618015479e8a9a5b017f"
+          "sha256": "6facd8e93fbeb12f68fa59b1eabc2770da09c87e513290de1b6e251d8afb689c"
         },
         {
           "path": "/data/v1/social/rule-of-law.csv",
@@ -2921,7 +2921,7 @@
           "path": "/data/v1/economy/russia-federal-budget.json",
           "media_type": "application/json",
           "bytes": 8044,
-          "sha256": "3c30d68beb38a6080a3fa83d612a7aaa81d2908ed2d6d483ea44e46d699ad8a9"
+          "sha256": "24b27ee1cb987fbad4c2eaab7d1c42ef22d64ad9a8503f32211ba817ab478eb8"
         },
         {
           "path": "/data/v1/economy/russia-federal-budget.csv",
@@ -2932,7 +2932,7 @@
       ],
       "category": "economy",
       "catalog_group": "additional",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-07-31",
       "temporal_resolution": "date"
     },
@@ -2956,7 +2956,7 @@
           "path": "/data/v1/economy/world-bank-macro.json",
           "media_type": "application/json",
           "bytes": 5548,
-          "sha256": "bd1c9b564d268867f1912408f2aad78f28cc0bd8b0608565c5513d324f551918"
+          "sha256": "74a42a98ae319218d3ca90ab2944691bc91d7204d69d6c45ae3e863e002af43f"
         },
         {
           "path": "/data/v1/economy/world-bank-macro.csv",
@@ -2967,7 +2967,7 @@
       ],
       "category": "economy",
       "catalog_group": "additional",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2025-12-31",
       "temporal_resolution": "date"
     },
@@ -2991,7 +2991,7 @@
           "path": "/data/v1/economy/nbu-exchange-rates.json",
           "media_type": "application/json",
           "bytes": 206307,
-          "sha256": "a12a50fd5e521de01074cf8fe15f56a536f8c310178c10559595e41e3e9eaf41"
+          "sha256": "0b78649906807c26318dbaa8f47e9df5c3e85c94f9711e714322a22d5287687f"
         },
         {
           "path": "/data/v1/economy/nbu-exchange-rates.csv",
@@ -3002,7 +3002,7 @@
       ],
       "category": "economy",
       "catalog_group": "additional",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-10-25",
       "temporal_resolution": "date"
     },
@@ -3026,7 +3026,7 @@
           "path": "/data/v1/fires/annual-estimates.json",
           "media_type": "application/json",
           "bytes": 10279,
-          "sha256": "c6e305f53c61eb5df2070ad054d4e217cbc9a32cdd54bc48d2afb4c31ebc0958"
+          "sha256": "da119e88356748aeff15045e51152aabdcd61bee1d99f58d00a0e28d9052f505"
         },
         {
           "path": "/data/v1/fires/annual-estimates.csv",
@@ -3037,7 +3037,7 @@
       ],
       "category": "fires",
       "catalog_group": "additional",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-10-21",
       "temporal_resolution": "date"
     },
@@ -3061,7 +3061,7 @@
           "path": "/data/v1/fires/weekly-estimates.json",
           "media_type": "application/json",
           "bytes": 32901,
-          "sha256": "b16e2ae258a37bfd2b03838c5a22208d83050b493e844e7a2ed817b095a9c3f9"
+          "sha256": "1a05f058fedc102c166df48d0f2f309854407d1df440e215138e65768b8a46a2"
         },
         {
           "path": "/data/v1/fires/weekly-estimates.csv",
@@ -3072,7 +3072,7 @@
       ],
       "category": "fires",
       "catalog_group": "additional",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2026-10-21",
       "temporal_resolution": "date"
     },
@@ -3101,7 +3101,7 @@
           "path": "/data/v1/fires/historical-annual.json",
           "media_type": "application/json",
           "bytes": 15563,
-          "sha256": "0a98967ef085501597b86e89c0eaadb58fd7e68caaa758dc57ec2b4864d094f2"
+          "sha256": "27c9c187f12d970370a6083d63fff3af23ed28fe016175ddb1fbf52889c4752a"
         },
         {
           "path": "/data/v1/fires/historical-annual.csv",
@@ -3112,7 +3112,7 @@
       ],
       "category": "fires",
       "catalog_group": "additional",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2024-12-31",
       "temporal_resolution": "date"
     },
@@ -3141,7 +3141,7 @@
           "path": "/data/v1/fires/historical-monthly.json",
           "media_type": "application/json",
           "bytes": 147592,
-          "sha256": "b5f19bcd25b2cf45beca2538e9068320a05d2ebdce07dd733d40645e26dcb4e0"
+          "sha256": "c4491ae860b525f950a646bf01ad4f42230b1496b134d7297079e298f5c0af20"
         },
         {
           "path": "/data/v1/fires/historical-monthly.csv",
@@ -3152,7 +3152,7 @@
       ],
       "category": "fires",
       "catalog_group": "additional",
-      "generated_at": "2026-12-07T17:08:20.453Z",
+      "generated_at": "2026-12-08T16:52:32.740Z",
       "last_observation": "2024-12-31",
       "temporal_resolution": "date"
     },
