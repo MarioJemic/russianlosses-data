@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset": "nbu_exchange_rates",
-  "generated_at": "2026-12-09T19:05:47.810Z",
+  "generated_at": "2026-12-10T21:01:18.414Z",
   "coverage_start": "2022-01-01",
   "coverage_end": "2026-10-25",
   "record_count": 1759,
