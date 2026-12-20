@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset": "fire_weekly_estimates",
-  "generated_at": "2026-12-18T11:28:10.363Z",
+  "generated_at": "2026-12-19T10:53:26.112Z",
   "coverage_start": "2026-01-07",
   "coverage_end": "2026-10-21",
   "record_count": 84,

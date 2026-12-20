@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset": "territory_periodic",
-  "generated_at": "2026-12-18T11:28:10.363Z",
+  "generated_at": "2026-12-19T10:53:26.112Z",
   "coverage_start": "2022-02-28",
   "coverage_end": "2026-09-02",
   "record_count": 61,
@@ -818,13 +818,13 @@
   ],
   "provenance": {
     "schema_version": "1.0.0",
-    "normalization_generated_at": "2026-12-18T11:23:00.590Z",
+    "normalization_generated_at": "2026-12-19T10:49:20.640Z",
     "source_snapshot": {
       "url": "https://raw.githubusercontent.com/conflict-investigations/nzz-maps/master/territory.csv",
       "archive_url": "/data/v1/territory/source.csv",
       "sha256": "a5bd218300af03351593e9b18444329a94fb2a2af400dd4527d9cb606f1950bb",
       "bytes": 50246,
-      "retrieved_at": "2026-12-18T11:23:00.590Z"
+      "retrieved_at": "2026-12-19T10:49:20.640Z"
     },
     "policy": {
       "version": "1.0.0",
