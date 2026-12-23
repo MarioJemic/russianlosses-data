@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
   "dataset": "territorial_human_cost_grid",
-  "generated_at": "2026-12-20T10:58:40.983Z",
+  "generated_at": "2026-12-22T20:32:58.295Z",
   "coverage_start": "2022-02-23",
-  "coverage_end": "2026-12-19",
+  "coverage_end": "2026-12-21",
   "record_count": 1911,
-  "event_count": 2719,
+  "event_count": 2721,
   "interpolated_event_count": 1584,
   "snapshot_count": 326,
   "grid": {
@@ -76,23 +76,7 @@
         }
       ],
       "refresh_status": "upstream",
-      "retrieved_at": "2026-12-05T13:06:50.628Z"
-    },
-    {
-      "name": "Minfin reported Russian losses",
-      "url": "https://index.minfin.com.ua/en/russian-invading/casualties/",
-      "role": "Recent reports checked against the historical API series; only new daily increments are appended",
-      "refresh_status": "secondary_upstream",
-      "primary_failure": "HTTP 403",
-      "retrieved_at": "2026-12-20T10:58:40.983Z",
-      "fetched_urls": [
-        "https://index.minfin.com.ua/en/russian-invading/casualties/"
-      ],
-      "coverage_start": "2026-12-05",
-      "coverage_end": "2026-12-19",
-      "verified_through": "2026-12-19",
-      "report_coverage_end": "2026-12-20",
-      "date_basis": "Morning report date minus one calendar day; checked against two overlapping API days"
+      "retrieved_at": "2026-12-22T20:32:58.295Z"
     },
     {
       "name": "Ukraine Common Operational Dataset administrative boundaries",
@@ -1152,19 +1136,19 @@
     {
       "month": "2026-12",
       "period_start": "2026-12-01",
-      "period_end": "2026-12-19",
-      "loss_observation_days": 19,
-      "reported_personnel_losses": 38250,
+      "period_end": "2026-12-21",
+      "loss_observation_days": 21,
+      "reported_personnel_losses": 42099,
       "russian_gained_cells": 0,
-      "ukrainian_liberated_cells": 0,
-      "changed_cell_events": 0,
-      "unique_changed_cells": 0,
+      "ukrainian_liberated_cells": 2,
+      "changed_cell_events": 2,
+      "unique_changed_cells": 2,
       "russian_gained_km2": 0,
-      "ukrainian_liberated_km2": 0,
-      "gross_changed_km2": 0,
-      "reported_personnel_per_changed_km2": null,
-      "reported_personnel_per_100km2": null,
-      "allocated_reported_personnel": null,
+      "ukrainian_liberated_km2": 200,
+      "gross_changed_km2": 200,
+      "reported_personnel_per_changed_km2": 210.495,
+      "reported_personnel_per_100km2": 21049.5,
+      "allocated_reported_personnel": 42099,
       "interpolated_transition_events": 0
     }
   ],
@@ -43963,10 +43947,10 @@
       ],
       "modeled_area_km2": 100,
       "baseline_status": "government_controlled",
-      "latest_status": "russian_occupied",
-      "transition_count": 3,
+      "latest_status": "government_controlled",
+      "transition_count": 4,
       "first_change_month": "2022-05",
-      "latest_change_month": "2025-01",
+      "latest_change_month": "2026-12",
       "events": [
         {
           "sequence": 1,
@@ -44018,6 +44002,23 @@
           "reported_personnel_per_changed_km2": 241.2,
           "reported_personnel_per_100km2": 24120,
           "modeled_personnel_allocation": 24120
+        },
+        {
+          "sequence": 4,
+          "direction": "ukrainian_liberation",
+          "from_status": "russian_occupied",
+          "to_status": "government_controlled",
+          "observed_from": "2026-12-04",
+          "observed_to": "2026-12-21",
+          "interval_days": 17,
+          "observed_month": "2026-12",
+          "modeled_month": "2026-12",
+          "confidence": "same_month",
+          "changed_area_km2": 100,
+          "reported_personnel_losses": 42099,
+          "reported_personnel_per_changed_km2": 210.495,
+          "reported_personnel_per_100km2": 21049.5,
+          "modeled_personnel_allocation": 21049.5
         }
       ]
     },
@@ -45268,10 +45269,10 @@
       ],
       "modeled_area_km2": 100,
       "baseline_status": "government_controlled",
-      "latest_status": "russian_occupied",
-      "transition_count": 3,
+      "latest_status": "government_controlled",
+      "transition_count": 4,
       "first_change_month": "2022-04",
-      "latest_change_month": "2025-04",
+      "latest_change_month": "2026-12",
       "events": [
         {
           "sequence": 1,
@@ -45323,6 +45324,23 @@
           "reported_personnel_per_changed_km2": 91.05,
           "reported_personnel_per_100km2": 9105,
           "modeled_personnel_allocation": 9105
+        },
+        {
+          "sequence": 4,
+          "direction": "ukrainian_liberation",
+          "from_status": "russian_occupied",
+          "to_status": "government_controlled",
+          "observed_from": "2026-12-04",
+          "observed_to": "2026-12-21",
+          "interval_days": 17,
+          "observed_month": "2026-12",
+          "modeled_month": "2026-12",
+          "confidence": "same_month",
+          "changed_area_km2": 100,
+          "reported_personnel_losses": 42099,
+          "reported_personnel_per_changed_km2": 210.495,
+          "reported_personnel_per_100km2": 21049.5,
+          "modeled_personnel_allocation": 21049.5
         }
       ]
     },
